@@ -62,3 +62,4 @@
 - [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2197064)
 - [GitHub](https://github.com/karvozavr/Quests)
 - [Макет](https://ninjamock.com/s/9C6GNTx)
+- [Диаграмма активностей](https://drive.google.com/file/d/1flG9I8Gd0ABKOVBYbDe6cqaSyI7n7jzo/view?usp=sharing)
