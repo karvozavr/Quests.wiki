@@ -59,6 +59,7 @@
 ## Информационные ресурсы
 - [Requirements](https://docs.google.com/document/d/1k4OiXj_z-9EgJx5Jn-hCC8xk_bQ9sceHuSwxqlKlZME/edit?usp=sharing)
 
+- [Диаграмма ганнта](https://google.gantter.com/gantterforgoogleapps/index.html?fileID=1VQ6XCboCP-12M7atDGEHcjFcdl8A39u9#amode=normal&fileID=1VQ6XCboCP-12M7atDGEHcjFcdl8A39u9)
 - [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2197064)
 - [GitHub](https://github.com/karvozavr/Quests)
 - [Макет](https://ninjamock.com/s/9C6GNTx)
