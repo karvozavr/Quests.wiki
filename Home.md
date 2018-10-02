@@ -64,3 +64,4 @@
 - [GitHub](https://github.com/karvozavr/Quests)
 - [Макет](https://ninjamock.com/s/9C6GNTx)
 - [Диаграмма активностей](https://drive.google.com/file/d/1flG9I8Gd0ABKOVBYbDe6cqaSyI7n7jzo/view?usp=sharing)
+- [Риски](https://docs.google.com/document/d/1RgmUcsxN2l3kZz-qrEAwypnF3ZdJpxt6_xNMgrLlln8/edit)
