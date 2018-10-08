@@ -68,3 +68,4 @@
 - [Новые требования](https://docs.google.com/document/d/1hhU0PVb_iiAdoHhhEhP--3RiSpcjMOGNLT0JVVaNE4U)
 - [Расходы за полтора месяца](https://docs.google.com/spreadsheets/d/1U_nXnbXXMS4Kw1ohucTqwN2rYnSlaV6hUFbrsHe8gpw/edit?usp=sharing)
 - [Требования по изменениям](https://docs.google.com/document/d/1hhU0PVb_iiAdoHhhEhP--3RiSpcjMOGNLT0JVVaNE4U/edit?usp=sharing)
+- [Текущие показатели](https://docs.google.com/spreadsheets/d/1U_nXnbXXMS4Kw1ohucTqwN2rYnSlaV6hUFbrsHe8gpw/edit#gid=0)
