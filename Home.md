@@ -67,3 +67,4 @@
 - [Риски](https://docs.google.com/document/d/1RgmUcsxN2l3kZz-qrEAwypnF3ZdJpxt6_xNMgrLlln8/edit)
 - [Новые требования](https://docs.google.com/document/d/1hhU0PVb_iiAdoHhhEhP--3RiSpcjMOGNLT0JVVaNE4U)
 - [Расходы за полтора месяца](https://docs.google.com/spreadsheets/d/1U_nXnbXXMS4Kw1ohucTqwN2rYnSlaV6hUFbrsHe8gpw/edit?usp=sharing)
+- [Требования по изменениям](https://docs.google.com/document/d/1hhU0PVb_iiAdoHhhEhP--3RiSpcjMOGNLT0JVVaNE4U/edit?usp=sharing)
